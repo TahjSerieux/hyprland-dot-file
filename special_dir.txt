@@ -1,0 +1,1 @@
+sddm_dir: /usr/share/sddm/themes
